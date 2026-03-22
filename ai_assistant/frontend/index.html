@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>物业 AI 客服</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <h1>物业 AI 客服</h1>
+    </header>
+
+    <main class="chat-main">
+      <div id="messages" class="messages"></div>
+      <div id="loading" class="loading hidden">
+        <span class="typing-dots"></span>
+        <span>正在思考...</span>
+      </div>
+    </main>
+
+    <footer class="chat-footer">
+      <div class="input-area">
+        <textarea
+          id="input"
+          placeholder="输入您的问题，如：物业费怎么交？"
+          rows="1"
+        ></textarea>
+        <button id="send" type="button" title="发送">发送</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
